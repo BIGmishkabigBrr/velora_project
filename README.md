@@ -14,6 +14,8 @@ P2P онлайн игра ( Глобальное подключение ) : В �
 
 Установить игру на Windows, MacOS, Android можно на этом Github репозитории по ссылке : https://github.com/BIGmishkabigBrr/velora_project в разделе releases.
 
+Подробную информацию об игре и возможностях можно найти на : (WIKI VELORA PROJECT)[https://github.com/BIGmishkabigBrr/velora_project/wiki]
+
 Планируемая дата выхода игры / Релиз : 2025/2026 год
 
 Copyright © BIGmishkabigBrr 2025
